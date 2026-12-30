@@ -11,7 +11,7 @@ import {PROXY_TYPE_KEY, PROXY_AUTOSTART, SUBDOMAIN_KEY} from "../env";
 import {Config} from "../makes/Config";
 
 
-@Injectable()
+@Injectable("REVERSE_PROXY_SERVICE")
 export class ReverseProxyService {
     public constructor(
         protected readonly projectService: ProjectService,
